@@ -1,3 +1,46 @@
+## [3.1.5](https://github.com/maxgfr/db-schema-viewer/compare/v3.1.4...v3.1.5) (2026-12-07)
+
+
+### Bug Fixes
+
+* update shared crypto and LLM dependencies ([aefafaf](https://github.com/maxgfr/db-schema-viewer/commit/aefafaf1bacb74d974bba884dd6045ae80dfa636))
+
+## [3.1.4](https://github.com/maxgfr/db-schema-viewer/compare/v3.1.3...v3.1.4) (2026-12-06)
+
+
+### Bug Fixes
+
+* **ci:** pin PQBox policy at its merged main commit ([37d467b](https://github.com/maxgfr/db-schema-viewer/commit/37d467b25cb00c5d5dc636a16c241d59f6f7dfeb))
+
+## [3.1.3](https://github.com/maxgfr/db-schema-viewer/compare/v3.1.2...v3.1.3) (2026-12-06)
+
+
+### Bug Fixes
+
+* **ci:** validate updated PQBox integration ([b12bf05](https://github.com/maxgfr/db-schema-viewer/commit/b12bf05e5c0fad42fcc7c5bab2c423def65f7cdf))
+* **security:** align application cryptography with pqbox ([a59d27d](https://github.com/maxgfr/db-schema-viewer/commit/a59d27d57c983d33c6df8b614788dd0c7ddf1985))
+
+## [3.1.2](https://github.com/maxgfr/db-schema-viewer/compare/v3.1.1...v3.1.2) (2026-12-04)
+
+
+### Bug Fixes
+
+* **web:** pqbox context encoding for the stored AI key, format version 2 ([86a75de](https://github.com/maxgfr/db-schema-viewer/commit/86a75dedbbdc2d985b710aa5e226f738368f2d9e)), closes [#29](https://github.com/maxgfr/db-schema-viewer/issues/29)
+
+## [3.1.1](https://github.com/maxgfr/db-schema-viewer/compare/v3.1.0...v3.1.1) (2026-12-03)
+
+
+### Bug Fixes
+
+* **web:** version byte and labelled additional data on the stored AI key ([d449c4f](https://github.com/maxgfr/db-schema-viewer/commit/d449c4f1097681fc0f1ee31a2e56733965931a2e)), closes [#29](https://github.com/maxgfr/db-schema-viewer/issues/29)
+
+# [3.1.0](https://github.com/maxgfr/db-schema-viewer/compare/v3.0.1...v3.1.0) (2026-12-03)
+
+
+### Features
+
+* **web:** encrypt the stored AI key with XChaCha20-Poly1305 via pqbox ([506030e](https://github.com/maxgfr/db-schema-viewer/commit/506030ee0842d7fef25d09b35027feb9fbc54214)), closes [#29](https://github.com/maxgfr/db-schema-viewer/issues/29)
+
 ## [3.0.1](https://github.com/maxgfr/db-schema-viewer/compare/v3.0.0...v3.0.1) (2026-11-02)
 
 
